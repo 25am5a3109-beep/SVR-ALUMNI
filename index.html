@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherPro - Advanced Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>WeatherPro</h1>
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn">Search</button>
+            <button id="location-btn">Use My Location</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="current-weather" class="weather-section">
+            <h2>Current Weather</h2>
+            <div id="current-weather-content">
+                <div class="loading">Loading current weather...</div>
+            </div>
+        </section>
+
+        <section id="forecast" class="weather-section">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast-content">
+                <div class="loading">Loading forecast...</div>
+            </div>
+        </section>
+
+        <section id="map-section" class="weather-section">
+            <h2>Weather Map</h2>
+            <div id="map"></div>
+        </section>
+
+        <section id="insights-section" class="weather-section">
+            <h2>Weather Insights & Tips</h2>
+            <div id="insights-content">
+                <div class="loading">Loading insights...</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 WeatherPro. Powered by OpenWeatherMap API.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
